@@ -1,0 +1,261 @@
+{
+  "kit": "mpc-red",
+  "pages": [
+    {
+      "name": "TUNING",
+      "controls": [
+        {
+          "param": "Ref Pitch",
+          "widget": "knob"
+        },
+        {
+          "param": "Fine Tune",
+          "widget": "knob"
+        },
+        {
+          "param": "Temperament",
+          "widget": "knob"
+        },
+        {
+          "param": "Root Key",
+          "widget": "knob"
+        },
+        {
+          "param": "Temper Blend",
+          "widget": "knob"
+        },
+        {
+          "param": "Transpose",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Reset Tune",
+          "widget": "switch"
+        }
+      ]
+    },
+    {
+      "name": "SYNTH",
+      "controls": [
+        {
+          "param": "H1 Fund",
+          "widget": "knob"
+        },
+        {
+          "param": "H2 Oct",
+          "widget": "knob"
+        },
+        {
+          "param": "H3 Fifth",
+          "widget": "knob"
+        },
+        {
+          "param": "H4 2Oct",
+          "widget": "knob"
+        },
+        {
+          "param": "H5 Third",
+          "widget": "knob"
+        },
+        {
+          "param": "Sub Wave",
+          "widget": "knob"
+        },
+        {
+          "param": "Cutoff",
+          "widget": "knob"
+        },
+        {
+          "param": "Resonance",
+          "widget": "knob"
+        },
+        {
+          "param": "Attack",
+          "widget": "knob"
+        },
+        {
+          "param": "Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "Sustain",
+          "widget": "knob"
+        },
+        {
+          "param": "Release",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Reset Synth",
+          "widget": "switch"
+        }
+      ]
+    },
+    {
+      "name": "MIX",
+      "controls": [
+        {
+          "param": "Add Level",
+          "widget": "knob"
+        },
+        {
+          "param": "Sub Level",
+          "widget": "knob"
+        },
+        {
+          "param": "Tone Layer",
+          "widget": "knob"
+        },
+        {
+          "param": "Tone Mix",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter Env",
+          "widget": "knob"
+        },
+        {
+          "param": "Keytrack",
+          "widget": "knob"
+        },
+        {
+          "param": "Stereo Spread",
+          "widget": "knob"
+        },
+        {
+          "param": "Master Level",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Expression",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Reset Mix",
+          "widget": "switch"
+        }
+      ]
+    },
+    {
+      "name": "FX",
+      "controls": [
+        {
+          "param": "Trem Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Trem Depth",
+          "widget": "knob"
+        },
+        {
+          "param": "Trem Shape",
+          "widget": "knob"
+        },
+        {
+          "param": "Chorus Mix",
+          "widget": "knob"
+        },
+        {
+          "param": "Echo Time",
+          "widget": "knob"
+        },
+        {
+          "param": "Echo Fdbk",
+          "widget": "knob"
+        },
+        {
+          "param": "Echo Mix",
+          "widget": "knob"
+        },
+        {
+          "param": "Poly / Mono",
+          "widget": "switch"
+        },
+        {
+          "param": "Glide",
+          "widget": "knob"
+        },
+        {
+          "param": "Bend Range",
+          "widget": "knob"
+        },
+        {
+          "param": "Vib Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Vib Depth",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Leslie",
+          "widget": "knob"
+        },
+        {
+          "param": "Reset FX",
+          "widget": "switch"
+        }
+      ]
+    }
+  ]
+}
