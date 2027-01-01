@@ -1,0 +1,4 @@
+[
+  { "id": "tempersynth", "version": "1.0.0", "device": "MPC One G2", "firmware": "3.11.0", "date": "2027-01-01" },
+  { "id": "tempersynth", "version": "1.0.0", "device": "MPC XL (Gen2)", "firmware": "3.11.0", "date": "2027-01-01" }
+]
